@@ -1,0 +1,16 @@
+/build*/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+/.vscode/
+/.env
+/.env.*
+!/.env.example
+/secrets/
+/games/
+__pycache__/
+*.log
+*.pem
+*.key
+*.[nN][eE][sS]
+*.bin

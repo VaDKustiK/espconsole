@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(espconsole)
+file(MAKE_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/games")
+littlefs_create_partition_image(library games FLASH_IN_PROJECT)

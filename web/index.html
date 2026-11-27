@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESPConsole</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div><span>NES</span><h1>ESPConsole</h1></div>
+    </header>
+    <p id="notice" role="status"></p>
+    <section id="library" aria-labelledby="library-heading">
+      <div class="bar library-bar">
+        <h2 id="library-heading">Game library</h2>
+        <input id="search" type="search" aria-label="Find a game" placeholder="Find a game">
+      </div>
+      <ul id="games"></ul>
+      <details id="settings">
+        <summary>Console access and Wi-Fi</summary>
+        <form id="unlock"><label>Console token <input id="token" type="password" autocomplete="off" required></label> <button>Unlock</button></form>
+        <form id="wifi" hidden>
+          <label>Profile <select id="slot"></select></label>
+          <label>Network name <input id="ssid" maxlength="32" required></label>
+          <label>Password <input id="password" type="password" maxlength="63" autocomplete="off"></label>
+          <button>Save</button> <button id="forget" type="button">Forget</button>
+        </form>
+      </details>
+    </section>
+    <section id="player" hidden>
+      <div class="bar"><button id="back">← Library</button><strong id="title"></strong><button id="full">Fullscreen</button></div>
+      <div id="display"><canvas id="screen" width="256" height="240" tabindex="0" aria-label="NES display"></canvas></div>
+      <p class="help">Arrows · Z/B · X/A · Enter/Start · Shift/Select</p>
+      <label class="help"><input id="zapper" type="checkbox"> Mouse Zapper</label>
+      <p class="help" id="pad">Plug a controller into this computer and press a button.</p>
+      <button id="map" hidden>Map controller</button>
+    </section>
+  </main>
+</body>
+</html>
